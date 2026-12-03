@@ -1,0 +1,24 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "LumioTemplate (Lumio Games AI Starter Template)",
+  "description": "Cross-platform AI-coding game project template by Lumio Games (lumiogames.cn / lumio.games). Stores specs, rules, art baseline, skills, and Lumio Games platform docs in .spec/ so developers can switch seamlessly between Claude Code, Codex, Cursor, and DeepSeek Harness (DSH).",
+  "folders": [
+    ".spec/knowledge/lumio-platform",
+    ".spec/skills",
+    "docs"
+  ],
+  "excludeFolders": [
+    ".github",
+    ".spec/tools/tests"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "rules": [
+    "LumioTemplate targets Node 26 LTS (see .node-version; @lumiogames/sdk supports Node 24.18-26.x, LGUI requires Node >= 24) and Git; no GitHub account is required.",
+    "After cloning, run 'node .spec/tools/link-skills.mjs' so Claude Code (.claude/skills, .claude/agents) and Codex (.agents/skills) discover project skills.",
+    "When packaging for Lumio Games (lumiogames.cn), use 'node .spec/tools/lumio-pack.mjs <distDir> <out.zip>' so index.html and lumio.json sit directly at ZIP root with relative asset paths (Vite base: './') and without lumio-bootstrap.js inside the ZIP.",
+    "LumioTemplate is source-available (derived LumioAgentSpec files are MIT; design/art skills are Apache-2.0); games created from it belong fully to the developer and may be published commercially."
+  ]
+}

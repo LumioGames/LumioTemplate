@@ -24,11 +24,11 @@
 
 ## What is LumioTemplate
 
-LumioTemplate is a game project template built by [LumioGames](https://lumio.games/studio/). It keeps your project context, standards, plans, and game development skills unified inside `.spec/` — **supporting Claude Code, Codex, Cursor, and any other AI coding Agent, so you can switch between different Agents at any time and keep building seamlessly**.
+LumioTemplate is a source-available game project template built by [Lumio Games (lumio.games)](https://lumio.games/). It keeps your project context, standards, plans, and game development skills unified inside `.spec/` — **supporting Claude Code, Codex, Cursor, and any other AI coding Agent, so you can switch between different Agents at any time and keep building seamlessly**.
 
 | <img src=".github/readme/icon-engine.svg" width="56" alt=""><br>**Works with All Agents, Switch Anytime** | <img src=".github/readme/icon-start.svg" width="56" alt=""><br>**Agent-Oriented Context Management** | <img src=".github/readme/icon-memory.svg" width="56" alt=""><br>**Built for LGUI & Lumio SDK** |
 | :-- | :-- | :-- |
-| Follows a unified repository specification supported by **Claude Code, Codex, Cursor**, and any Agent that reads repo docs — no plugins required. Start a feature in Claude today and continue in Codex tomorrow without re-explaining your project. | Gameplay design, art direction, coding rules, implementation plans, and bug records live right in the repo. Every new session or tool reads the latest state, keeping your project organized as it grows. | Includes complete Lumio platform guides: build game UI in the browser with [LGUI](https://github.com/LumioGames/LGUI), wire up cloud saves, leaderboards, and achievements with [Lumio SDK](https://github.com/LumioGames/LumioSDK), and pack for [Lumio](https://lumio.games/studio/) (or use Unity, UE, etc.). |
+| Follows a unified repository specification supported by **Claude Code, Codex, Cursor**, and any Agent that reads repo docs — no plugins required. Start a feature in Claude today and continue in Codex tomorrow without re-explaining your project. | Gameplay design, art direction, coding rules, implementation plans, and bug records live right in the repo. Every new session or tool reads the latest state, keeping your project organized as it grows. | Includes complete Lumio Games platform guides: build game UI in the browser with [LGUI](https://github.com/LumioGames/LGUI), wire up cloud saves, leaderboards, and achievements with [Lumio SDK](https://github.com/LumioGames/LumioSDK), and pack for [Lumio Games](https://lumio.games/studio/) (or use Unity, UE, etc.). |
 
 ## Featured Capabilities
 
@@ -50,7 +50,7 @@ No GitHub account needed — your project lives on your own computer by default.
 1. **Send the link to your Agent** (easiest): paste `https://github.com/LumioGames/LumioTemplate` into any Agent chat (Claude Code, Codex, …) and say “Create a game project for me with LumioTemplate”.
 2. **Download it yourself**: put this repo in an empty folder (`git clone https://github.com/LumioGames/LumioTemplate <folder>`, or Code → Download ZIP on this page and unzip), open the folder in your Agent, and say `Start`. If you want a GitHub backup from day one, click **[Use this template](https://github.com/LumioGames/LumioTemplate/generate)** first and clone your new repo.
 
-Missing Node or Git? The Agent asks you once and, with your OK, installs them from the official sources. When you later want a cloud backup or to build with others, just tell the Agent; publishing to Lumio does not need GitHub.
+Missing Node or Git? The Agent asks you once and, with your OK, installs them from the official sources. When you later want a cloud backup or to build with others, just tell the Agent; publishing to Lumio Games does not need GitHub.
 
 > **Quick Guide for AI Agents** (follow in order when the user gives you this repo URL):
 >
@@ -59,14 +59,19 @@ Missing Node or Git? The Agent asks you once and, with your OK, installs them fr
 > 3. Run `node <project-dir>/.spec/tools/link-skills.mjs` to create the three local links Claude Code and Codex use to find the skills (not tracked by git; directory junctions on Windows, so no Developer Mode needed).
 > 4. If cloned into the current directory, read the files `AGENTS.md` points to and follow `.spec/skills/lumio-init/SKILL.md` to initialize the project (it does not rely on the client having discovered the skills); if cloned into a subfolder, ask the user to open a new session in that subfolder and say `Start`. Tell the user outcomes (“saved”, “checks passed”), not git terms like commit or branch; ask before every external action (cloud backup, publishing).
 
-## Ecosystem & Platform
+## Lumio Games Ecosystem
+
+LumioTemplate is part of the public toolchain from [Lumio Games (lumio.games)](https://lumio.games/), an AI-Native game development platform built for commercial-grade games (China mainland mirror: [lumiogames.cn](https://lumiogames.cn/)):
 
 | Product / Repo | Description |
 | :-- | :-- |
-| **[Lumio Studio](https://lumio.games/studio/)** | `lumio.games/studio` — Upload game ZIPs, configure cloud saves & leaderboards, manage releases, and create Author API keys. |
-| **[LGUI](https://github.com/LumioGames/LGUI)** | Engine-independent game UI framework designed for AI Agents — build and preview game interfaces directly in the browser. |
-| **[Lumio SDK](https://github.com/LumioGames/LumioSDK)** | `@lumiogames/sdk` — Platform sign-in state, cloud saves, leaderboards, achievements, game chat, and local simulator. |
-| **[LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** | The general-purpose Agent context and project management framework powering `.spec/`. |
+| **[Lumio Games](https://lumio.games/)** | Cross-platform instant-play browser game platform (China mainland: [lumiogames.cn](https://lumiogames.cn/)). |
+| **[Lumio Games Studio](https://lumio.games/studio/)** | `lumio.games/studio` — Free serverless game hosting, ZIP upload, cloud saves & leaderboards, release management, and Author API keys. |
+| **[Engineering Blog](https://blog.lumio.games/)** | Game systems, AI workflows, and engineering notes (China mainland: [blog.lumiogames.cn](https://blog.lumiogames.cn/)). |
+| **[LGUI](https://github.com/LumioGames/LGUI)** | Engine-independent game UI framework designed for AI Agents — build and preview in the browser and export to Unity (source-available). |
+| **[Bowerbird](https://github.com/LumioGames/Bowerbird)** | Local-folder game asset manager with 3D preview and MCP server (source-available). |
+| **[LumioSDK](https://github.com/LumioGames/LumioSDK)** | `@lumiogames/sdk` — Platform sign-in state, cloud saves, leaderboards, achievements, game chat, and local simulator (source-available). |
+| **[LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** | The general-purpose multi-agent context and project management framework powering `.spec/` (MIT). |
 
 ## License
 

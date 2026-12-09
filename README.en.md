@@ -68,6 +68,7 @@ LumioTemplate is part of the public toolchain from [Lumio Games (lumio.games)](h
 | **[Lumio Games](https://lumio.games/)** | Cross-platform instant-play browser game platform (China mainland: [lumiogames.cn](https://lumiogames.cn/)). |
 | **[Lumio Games Studio](https://lumio.games/studio/)** | `lumio.games/studio` — Free serverless game hosting, ZIP upload, cloud saves & leaderboards, release management, and Author API keys. |
 | **[Engineering Blog](https://blog.lumio.games/)** | Game systems, AI workflows, and engineering notes (China mainland: [blog.lumiogames.cn](https://blog.lumiogames.cn/)). |
+| **[Developer Wiki](https://wiki.lumio.games/)** | *Vibe Games: All You Need*: multilingual AI game dev & 15-platform publishing handbook in EN/JA/KO/ZH (China mainland: [wiki.lumiogames.cn](https://wiki.lumiogames.cn/)). |
 | **[LGUI](https://github.com/LumioGames/LGUI)** | Engine-independent game UI framework designed for AI Agents — build and preview in the browser and export to Unity (source-available). |
 | **[Bowerbird](https://github.com/LumioGames/Bowerbird)** | Local-folder game asset manager with 3D preview and MCP server (source-available). |
 | **[LumioSDK](https://github.com/LumioGames/LumioSDK)** | `@lumiogames/sdk` — Platform sign-in state, cloud saves, leaderboards, achievements, game chat, and local simulator (source-available). |

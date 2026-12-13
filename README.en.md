@@ -59,6 +59,14 @@ Missing Node or Git? The Agent asks you once and, with your OK, installs them fr
 > 3. Run `node <project-dir>/.spec/tools/link-skills.mjs` to create the three local links Claude Code and Codex use to find the skills (not tracked by git; directory junctions on Windows, so no Developer Mode needed).
 > 4. If cloned into the current directory, read the files `AGENTS.md` points to and follow `.spec/skills/lumio-init/SKILL.md` to initialize the project (it does not rely on the client having discovered the skills); if cloned into a subfolder, ask the user to open a new session in that subfolder and say `Start`. Tell the user outcomes (“saved”, “checks passed”), not git terms like commit or branch; ask before every external action (cloud backup, publishing).
 
+## Share Your Game (`Play on Lumio Games` Badge)
+
+Once your build is live on [Lumio Games Studio](https://lumio.games/studio/), drop this badge into your game repo's README or devlog so players can launch it in one click:
+
+```markdown
+[![Play on Lumio Games](https://img.shields.io/badge/Play_Free_in_Browser-Lumio_Games-2563EB?style=for-the-badge&logo=gamepad&logoColor=white)](https://lumio.games/g/<your-game-slug>)
+```
+
 ## Lumio Games Ecosystem
 
 LumioTemplate is part of the public toolchain from [Lumio Games (lumio.games)](https://lumio.games/), an AI-Native game development platform built for commercial-grade games (China mainland mirror: [lumiogames.cn](https://lumiogames.cn/)):
@@ -68,7 +76,7 @@ LumioTemplate is part of the public toolchain from [Lumio Games (lumio.games)](h
 | **[Lumio Games](https://lumio.games/)** | Cross-platform instant-play browser game platform (China mainland: [lumiogames.cn](https://lumiogames.cn/)). |
 | **[Lumio Games Studio](https://lumio.games/studio/)** | `lumio.games/studio` — Free serverless game hosting, ZIP upload, cloud saves & leaderboards, release management, and Author API keys. |
 | **[Engineering Blog](https://blog.lumio.games/)** | Game systems, AI workflows, and engineering notes (China mainland: [blog.lumiogames.cn](https://blog.lumiogames.cn/)). |
-| **[Developer Wiki](https://wiki.lumio.games/)** | *Vibe Games: All You Need*: multilingual AI game dev & 15-platform publishing handbook in EN/JA/KO/ZH (China mainland: [wiki.lumiogames.cn](https://wiki.lumiogames.cn/)). |
+| **[Developer Wiki](https://wiki.lumio.games/)** | *Vibe Games: All You Need*: multilingual AI game dev & 20-platform publishing handbook in EN/JA/KO/ZH (China mainland: [wiki.lumiogames.cn](https://wiki.lumiogames.cn/)). |
 | **[LGUI](https://github.com/LumioGames/LGUI)** | Engine-independent game UI framework designed for AI Agents — build and preview in the browser and export to Unity (source-available). |
 | **[Bowerbird](https://github.com/LumioGames/Bowerbird)** | Local-folder game asset manager with 3D preview and MCP server (source-available). |
 | **[LumioSDK](https://github.com/LumioGames/LumioSDK)** | `@lumiogames/sdk` — Platform sign-in state, cloud saves, leaderboards, achievements, game chat, and local simulator (source-available). |

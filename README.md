@@ -59,6 +59,14 @@ LumioTemplate 是 [Lumio Games（lumiogames.cn）](https://lumiogames.cn/) 出�
 > 3. 跑 `node <项目目录>/.spec/tools/link-skills.mjs`，在本地建好 Claude Code 和 Codex 找技能用的三条链接（不进 git；Windows 上是目录联接，不需要开发者模式）。
 > 4. 克隆在当前目录：读 `AGENTS.md` 指向的文档，按 `.spec/skills/lumio-init/SKILL.md` 带用户完成初始化（不依赖客户端已经发现技能）；克隆在子目录：请用户在该子目录开新对话说「开始」。跟用户只说结果（「存档了」「检查通过了」），不说提交、分支这类词；对外操作（备份到云端、发布）每次都先征得用户同意。
 
+## 分享你的游戏（一键挂上「在线试玩」徽章）
+
+发布到 [Lumio Games 创作中心](https://lumiogames.cn/studio/) 拿到游戏链接后，可以把下面这行徽章贴进你自己的仓库 README、博客或掘金/知乎文章里，方便玩家一键在浏览器里点开试玩：
+
+```markdown
+[![在 Lumio Games 在线试玩](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E5%85%8D%E8%B4%B9%E8%AF%95%E7%8E%A9-Lumio_Games-2563EB?style=for-the-badge&logo=gamepad&logoColor=white)](https://lumiogames.cn/g/<your-game-slug>)
+```
+
 ## Lumio Games 生态
 
 LumioTemplate 是 [Lumio Games（lumiogames.cn）](https://lumiogames.cn/) 面向高质量、商业级 AI 游戏研发的公开工具链之一（海外镜像：[lumio.games](https://lumio.games/)）：
@@ -68,7 +76,7 @@ LumioTemplate 是 [Lumio Games（lumiogames.cn）](https://lumiogames.cn/) 面�
 | **[Lumio Games 官网](https://lumiogames.cn/)** | 跨平台浏览器即点即玩的 AI Native 游戏平台（海外：[lumio.games](https://lumio.games/)）。 |
 | **[创作中心（Studio）](https://lumiogames.cn/studio/)** | `lumiogames.cn/studio` — 免费免服务器游戏托管、上传 ZIP 包、配置云存档与排行榜、管理版本、获取作者 API 密钥。 |
 | **[技术博客](https://blog.lumiogames.cn/)** | 游戏系统、AI 工作流与工程实践笔记（海外：[blog.lumio.games](https://blog.lumio.games/)）。 |
-| **[开发者知识库（Wiki）](https://wiki.lumiogames.cn/)** | 《Vibe Games: All You Need》AI 游戏研发与全球 15 平台合规上架指南（海外 4 语：[wiki.lumio.games](https://wiki.lumio.games/)）。 |
+| **[开发者知识库（Wiki）](https://wiki.lumiogames.cn/)** | 《Vibe Games: All You Need》AI 游戏研发与全球 20 平台合规上架指南（海外 4 语：[wiki.lumio.games](https://wiki.lumio.games/)）。 |
 | **[LGUI](https://github.com/LumioGames/LGUI)** | 面向 AI Agent 的跨引擎游戏 UI 框架，不依赖游戏引擎，在浏览器中构建、预览并可导出至 Unity（源码公开）。 |
 | **[Bowerbird](https://github.com/LumioGames/Bowerbird)** | 本地文件夹即资产库、支持 3D 预览与 MCP 接口的游戏资产管理器（源码公开）。 |
 | **[LumioSDK](https://github.com/LumioGames/LumioSDK)** | `@lumiogames/sdk` — 提供平台登录状态、云存档、排行榜、成就、游戏公屏与本地模拟器（源码公开）。 |
